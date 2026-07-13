@@ -1,4 +1,4 @@
-# claude-skills-hub
+﻿# claude-skills-hub
 
 > **The reference registry for the Claude Skills ecosystem.**
 
@@ -115,7 +115,7 @@ Your capability is defined strictly by the `SKILL.md` frontmatter. Construct a f
    name: my-skill
    version: 1.0.0
    description: Does something awesome.
-   author: <m-shamim09>
+   author: <agentic-saim09>
    license: MIT
    claude_min_version: "3.5"
    triggers:
@@ -150,8 +150,8 @@ To strictly protect user safety and maintain boundaries:
 
 ## Author & Contact
 
-- **Author:** Muhammad Shamim
-- **GitHub:** [@m-shamim09](https://github.com/m-shamim09)
-- **Email:** [mshamim.work@gmail.com](mailto:mshamim.work@gmail.com)
-- **Profile:** https://github.com/m-shamim09
+- **Author:** Agentic Saim
+- **GitHub:** [@agentic-saim09](https://github.com/agentic-saim09)
+- **Email:** [agenticsaim.work@gmail.com](mailto:agenticsaim.work@gmail.com)
+- **Profile:** https://github.com/agentic-saim09
 
